@@ -1,0 +1,39 @@
+{
+  "a" : "v-polars",
+  "b" : "v-cine-club",
+  "score" : 0.4308,
+  "themes" : {
+    "a" : "books.novels",
+    "b" : "film_tv.movies"
+  },
+  "reasons" : [ {
+    "code" : "TENSION",
+    "type" : "COMPLEMENT",
+    "intensity" : 1,
+    "a" : "books.novels",
+    "b" : "film_tv.movies"
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "M",
+    "b" : "L"
+  }, {
+    "code" : "LAST_CROSSED",
+    "date" : "2026-08-20",
+    "days" : 105
+  }, {
+    "code" : "SHARED_LANGUAGE",
+    "languages" : [ "fr" ]
+  } ],
+  "components" : {
+    "P" : 0.0,
+    "C" : 0.7,
+    "E" : 0.6666666666666667,
+    "N" : 0.5833333333333334,
+    "themeWeight" : 1.0,
+    "languageFactor" : 1.0
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default",
+  "eligible" : true
+}

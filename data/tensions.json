@@ -1,0 +1,437 @@
+{
+  "version": "2026.12.0",
+  "license": "CC-BY-SA-4.0",
+  "description": "Cross-Community tension graph v0. A link between two themes also applies to their sub-themes; the most specific link wins.",
+  "tensions": [
+    {
+      "a": "books.novels",
+      "b": "film_tv.movies",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Adaptations : le livre et le film racontent la même histoire autrement.",
+        "en": "Adaptations: the book and the film tell the same story differently."
+      }
+    },
+    {
+      "a": "books.comics",
+      "b": "film_tv.anime",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Mangas et animés : la même œuvre, sur papier et à l'écran.",
+        "en": "Manga and anime: the same work, on paper and on screen."
+      }
+    },
+    {
+      "a": "books.comics",
+      "b": "film_tv.animation",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Bande dessinée et animation partagent leurs univers et leurs auteurs.",
+        "en": "Comics and animation share worlds and creators."
+      }
+    },
+    {
+      "a": "film_tv.series",
+      "b": "film_tv.movies",
+      "type": "RIVALRY",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Série ou film : deux façons de raconter, chacune a ses fidèles.",
+        "en": "Series or film: two ways to tell a story, each with its loyal fans."
+      }
+    },
+    {
+      "a": "film_tv.documentaries",
+      "b": "news.fact_checking",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Le documentaire et la vérification des faits cherchent tous deux le réel.",
+        "en": "Documentaries and fact-checking both chase what is real."
+      }
+    },
+    {
+      "a": "gaming.console",
+      "b": "gaming.pc",
+      "type": "RIVALRY",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Console contre PC : la rivalité la plus ancienne du jeu vidéo.",
+        "en": "Console versus PC: gaming's oldest rivalry."
+      }
+    },
+    {
+      "a": "gaming.mobile",
+      "b": "gaming.console",
+      "type": "RIVALRY",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Le jeu sur téléphone face au jeu de salon.",
+        "en": "Phone gaming versus living-room gaming."
+      }
+    },
+    {
+      "a": "gaming.retro",
+      "b": "gaming.esports",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Le jeu comme patrimoine, ou comme compétition.",
+        "en": "Games as heritage, or as competition."
+      }
+    },
+    {
+      "a": "gaming.game_dev",
+      "b": "tech.programming",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Créer des jeux, c'est d'abord programmer.",
+        "en": "Making games starts with programming."
+      }
+    },
+    {
+      "a": "tech.ai",
+      "b": "art.drawing",
+      "type": "DEBATE",
+      "intensity": 2,
+      "rationale": {
+        "fr": "La création par IA vue par celles et ceux qui dessinent à la main.",
+        "en": "AI-generated art as seen by people who draw by hand."
+      }
+    },
+    {
+      "a": "tech.ai",
+      "b": "books.writing",
+      "type": "DEBATE",
+      "intensity": 2,
+      "rationale": {
+        "fr": "Écrire avec ou sans IA : ce qu'on gagne, ce qu'on perd.",
+        "en": "Writing with or without AI: what is gained, what is lost."
+      }
+    },
+    {
+      "a": "tech.cybersecurity",
+      "b": "tech.apps",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Ceux qui construisent les apps et ceux qui les protègent.",
+        "en": "Those who build apps and those who secure them."
+      }
+    },
+    {
+      "a": "tech.startups",
+      "b": "business.entrepreneurship",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Deux façons de parler de la création d'entreprise.",
+        "en": "Two angles on starting a company."
+      }
+    },
+    {
+      "a": "nature.ecology",
+      "b": "tech.gadgets",
+      "type": "DEBATE",
+      "intensity": 2,
+      "rationale": {
+        "fr": "Le goût des nouveaux appareils face à leur coût pour la planète.",
+        "en": "The appeal of new devices versus their cost to the planet."
+      }
+    },
+    {
+      "a": "business.crypto",
+      "b": "business.economy",
+      "type": "DEBATE",
+      "intensity": 2,
+      "rationale": {
+        "fr": "Monnaies numériques et économie classique ne voient pas l'argent de la même façon.",
+        "en": "Digital currencies and classical economics see money differently."
+      }
+    },
+    {
+      "a": "business.crypto",
+      "b": "business.investing",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Investir dans la crypto ou sur les marchés traditionnels.",
+        "en": "Investing in crypto or in traditional markets."
+      }
+    },
+    {
+      "a": "education.university",
+      "b": "business.entrepreneurship",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Le diplôme ou la création d'entreprise : deux chemins de réussite.",
+        "en": "A degree or a company: two paths to success."
+      }
+    },
+    {
+      "a": "education.school",
+      "b": "education.online_courses",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Apprendre en classe ou en ligne.",
+        "en": "Learning in a classroom or online."
+      }
+    },
+    {
+      "a": "music.hiphop",
+      "b": "music.rock",
+      "type": "RIVALRY",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Deux cultures musicales qui se chambrent depuis des décennies.",
+        "en": "Two music cultures that have teased each other for decades."
+      }
+    },
+    {
+      "a": "music.rnb",
+      "b": "music.hiphop",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Le RnB et le hip-hop partagent artistes et producteurs.",
+        "en": "R&B and hip-hop share artists and producers."
+      }
+    },
+    {
+      "a": "music.afrobeats",
+      "b": "music.pop",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "L'afrobeats nourrit la pop mondiale.",
+        "en": "Afrobeats feeds global pop."
+      }
+    },
+    {
+      "a": "art.photography",
+      "b": "travel.destinations",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Le voyage se raconte en images.",
+        "en": "Travel is told in pictures."
+      }
+    },
+    {
+      "a": "art.street_art",
+      "b": "art.design",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "L'art de la rue et l'art des agences.",
+        "en": "Street art and studio design."
+      }
+    },
+    {
+      "a": "fashion.streetwear",
+      "b": "fashion.luxury",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "La mode de la rue et celle des maisons de luxe.",
+        "en": "Street fashion and luxury houses."
+      }
+    },
+    {
+      "a": "fashion.makeup",
+      "b": "fashion.skincare",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Maquiller la peau, en prendre soin.",
+        "en": "Making up the skin, taking care of it."
+      }
+    },
+    {
+      "a": "food.pastry",
+      "b": "health.nutrition",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Le plaisir du sucré et l'équilibre alimentaire.",
+        "en": "The pleasure of sweets and a balanced diet."
+      }
+    },
+    {
+      "a": "health.workout",
+      "b": "health.yoga",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Performance ou lenteur : deux façons de prendre soin de son corps.",
+        "en": "Performance or stillness: two ways to care for the body."
+      }
+    },
+    {
+      "a": "health.medicine",
+      "b": "health.wellbeing",
+      "type": "DEBATE",
+      "intensity": 2,
+      "rationale": {
+        "fr": "Ce qui est prouvé, ce qui fait du bien : médecine et bien-être.",
+        "en": "What is proven and what feels good: medicine and wellbeing."
+      }
+    },
+    {
+      "a": "sport.combat",
+      "b": "health.workout",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Les sports de combat et la préparation physique.",
+        "en": "Combat sports and physical training."
+      }
+    },
+    {
+      "a": "sport.football",
+      "b": "sport.basketball",
+      "type": "RIVALRY",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Quel est le roi des sports collectifs ?",
+        "en": "Which is the king of team sports?"
+      }
+    },
+    {
+      "a": "sport.motorsport",
+      "b": "nature.ecology",
+      "type": "DEBATE",
+      "intensity": 2,
+      "rationale": {
+        "fr": "La passion du moteur face à l'urgence écologique.",
+        "en": "Love of engines versus ecological urgency."
+      }
+    },
+    {
+      "a": "travel.backpacking",
+      "b": "travel.city_guides",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Voyager léger ou voyager guidé.",
+        "en": "Travelling light or travelling guided."
+      }
+    },
+    {
+      "a": "travel.road_trips",
+      "b": "nature.ecology",
+      "type": "DEBATE",
+      "intensity": 2,
+      "rationale": {
+        "fr": "Partir loin et protéger la planète.",
+        "en": "Travelling far and protecting the planet."
+      }
+    },
+    {
+      "a": "travel.expat",
+      "b": "travel.tips",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Ceux qui vivent ailleurs conseillent ceux qui y passent.",
+        "en": "People living abroad advise those passing through."
+      }
+    },
+    {
+      "a": "nature.pets",
+      "b": "nature.wildlife",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Les animaux de compagnie et les animaux sauvages.",
+        "en": "Pets and wild animals."
+      }
+    },
+    {
+      "a": "humor.satire",
+      "b": "news.fact_checking",
+      "type": "CONTRAST",
+      "intensity": 1,
+      "rationale": {
+        "fr": "L'information détournée et l'information vérifiée.",
+        "en": "News bent for laughs and news checked for facts."
+      }
+    },
+    {
+      "a": "science.physics",
+      "b": "spirituality.philosophy",
+      "type": "CONTRAST",
+      "intensity": 2,
+      "rationale": {
+        "fr": "Ce que la science explique, ce que la philosophie demande.",
+        "en": "What science explains, what philosophy asks."
+      }
+    },
+    {
+      "a": "spirituality.philosophy",
+      "b": "spirituality.personal_growth",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Penser la vie et la faire grandir.",
+        "en": "Thinking about life and growing in it."
+      }
+    },
+    {
+      "a": "community.volunteering",
+      "b": "community.associations",
+      "type": "COMPLEMENT",
+      "intensity": 1,
+      "rationale": {
+        "fr": "Les bénévoles et les associations qui les accueillent.",
+        "en": "Volunteers and the associations that welcome them."
+      }
+    },
+    {
+      "a": "news.politics",
+      "b": "news.society",
+      "type": "DEBATE",
+      "intensity": 3,
+      "rationale": {
+        "fr": "Politique et société : convictions fortes, seulement avec une modération préparée.",
+        "en": "Politics and society: strong convictions, only with prepared moderation."
+      }
+    },
+    {
+      "a": "spirituality.christianity",
+      "b": "spirituality.islam",
+      "type": "DEBATE",
+      "intensity": 3,
+      "rationale": {
+        "fr": "Dialogue interreligieux : seulement avec une modération préparée.",
+        "en": "Interfaith dialogue: only with prepared moderation."
+      }
+    },
+    {
+      "a": "spirituality.christianity",
+      "b": "spirituality.judaism",
+      "type": "DEBATE",
+      "intensity": 3,
+      "rationale": {
+        "fr": "Dialogue interreligieux : seulement avec une modération préparée.",
+        "en": "Interfaith dialogue: only with prepared moderation."
+      }
+    },
+    {
+      "a": "spirituality.islam",
+      "b": "spirituality.judaism",
+      "type": "DEBATE",
+      "intensity": 3,
+      "rationale": {
+        "fr": "Dialogue interreligieux : seulement avec une modération préparée.",
+        "en": "Interfaith dialogue: only with prepared moderation."
+      }
+    }
+  ]
+}

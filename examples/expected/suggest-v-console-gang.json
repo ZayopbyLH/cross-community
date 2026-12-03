@@ -1,0 +1,39 @@
+[ {
+  "a" : "v-console-gang",
+  "b" : "v-pc-master",
+  "score" : 0.64,
+  "themes" : {
+    "a" : "gaming.console",
+    "b" : "gaming.pc"
+  },
+  "reasons" : [ {
+    "code" : "SAME_DOMAIN",
+    "theme" : "gaming"
+  }, {
+    "code" : "TENSION",
+    "type" : "RIVALRY",
+    "intensity" : 1,
+    "a" : "gaming.console",
+    "b" : "gaming.pc"
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "L",
+    "b" : "XL"
+  }, {
+    "code" : "NEVER_CROSSED"
+  }, {
+    "code" : "SHARED_LANGUAGE",
+    "languages" : [ "en" ]
+  } ],
+  "components" : {
+    "P" : 0.3333333333333333,
+    "C" : 0.8,
+    "E" : 0.6666666666666667,
+    "N" : 1.0,
+    "themeWeight" : 1.0,
+    "languageFactor" : 1.0
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default"
+} ]

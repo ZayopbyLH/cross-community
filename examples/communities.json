@@ -1,0 +1,28 @@
+{
+  "asOf": "2026-12-03",
+  "communities": [
+    {"id": "v-orange-fc", "themes": ["sport.football"], "size": "L", "languages": ["fr"],
+     "topics": [{"key": "#derby", "level": "HIGH", "event": "MATCH", "date": "2026-12-06", "curated": true, "intensity": 1}]},
+    {"id": "v-azur-fc", "themes": ["sport.football"], "size": "L", "languages": ["fr"],
+     "topics": [{"key": "#derby", "level": "MEDIUM", "event": "MATCH", "date": "2026-12-06", "curated": true, "intensity": 1}]},
+    {"id": "v-basket-fr", "themes": ["sport.basketball"], "size": "M", "languages": ["fr"]},
+    {"id": "v-console-gang", "themes": ["gaming.console"], "size": "L", "languages": ["fr", "en"]},
+    {"id": "v-pc-master", "themes": ["gaming.pc"], "size": "XL", "languages": ["en"]},
+    {"id": "v-retro", "themes": ["gaming.retro"], "size": "S", "languages": ["fr"]},
+    {"id": "v-esport", "themes": ["gaming.esports"], "size": "M", "languages": ["fr"],
+     "status": {"state": "IN_CROSS", "until": "2026-12-10"}},
+    {"id": "v-createurs-ia", "themes": ["tech.ai"], "size": "M", "languages": ["fr"]},
+    {"id": "v-croquis", "themes": ["art.drawing", {"id": "art.design", "weight": 0.5}], "size": "S", "languages": ["fr"]},
+    {"id": "v-polars", "themes": ["books.novels"], "size": "M", "languages": ["fr"],
+     "history": [{"other": "v-cine-club", "date": "2026-08-20"}]},
+    {"id": "v-cine-club", "themes": ["film_tv.movies"], "size": "L", "languages": ["fr"]},
+    {"id": "v-binge", "themes": ["film_tv.series"], "size": "XL", "languages": ["en"]},
+    {"id": "v-debat-gauche", "themes": ["news.politics"], "size": "L", "languages": ["fr"],
+     "topics": [{"key": "#election", "level": "HIGH", "event": "ELECTION", "date": "2026-12-13", "curated": true, "intensity": 3}]},
+    {"id": "v-debat-droite", "themes": ["news.politics"], "size": "XL", "languages": ["fr"],
+     "topics": [{"key": "#election", "level": "HIGH", "event": "ELECTION", "date": "2026-12-13", "curated": true, "intensity": 3}]},
+    {"id": "v-road-trip", "themes": ["travel.road_trips"], "size": "M", "languages": ["fr"]},
+    {"id": "v-climat", "themes": ["nature.ecology"], "size": "L", "languages": ["fr", "en"]}
+  ],
+  "excludedPairs": [["v-retro", "v-console-gang"]]
+}

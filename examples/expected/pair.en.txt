@@ -1,0 +1,6 @@
+0.94  v-azur-fc ↔ v-orange-fc  same discipline: Football · #derby discussed in both groups (medium) · match on 6 Dec · same size · never crossed · fr  [2026-12-05 → 2026-12-07]
+0.93  v-debat-droite ↔ v-debat-gauche  same discipline: Politics · #election discussed in both groups (high) · election on 13 Dec · close sizes · never crossed · fr  [2026-12-12 → 2026-12-14]
+0.64  v-console-gang ↔ v-pc-master  same domain: Gaming · friendly rivalry · close sizes · never crossed · en
+0.58  v-climat ↔ v-road-trip  argued debate · close sizes · never crossed · fr
+0.58  v-createurs-ia ↔ v-croquis  argued debate · close sizes · never crossed · fr
+0.58  v-binge ↔ v-cine-club  same domain: Movies & series · friendly rivalry · close sizes · never crossed · no common language

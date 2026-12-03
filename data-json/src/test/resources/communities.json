@@ -1,0 +1,14 @@
+{
+  "asOf": "2026-12-03",
+  "communities": [
+    {"id": "v-orange-supporters", "themes": ["sport.football"], "size": "L", "languages": ["fr"],
+     "topics": [{"key": "agenda:2026-12-06-derby", "level": "HIGH", "event": "MATCH", "date": "2026-12-06", "curated": true, "intensity": 1}]},
+    {"id": "v-azur-ultras", "themes": ["sport.football"], "size": "M", "languages": ["fr"],
+     "topics": [{"key": "agenda:2026-12-06-derby", "level": "MEDIUM", "event": "MATCH", "date": "2026-12-06", "curated": true, "intensity": 1}]},
+    {"id": "v-console", "themes": ["gaming.console"], "size": "L", "languages": ["fr", "en"]},
+    {"id": "v-pc-master", "themes": ["gaming.pc"], "size": "XL", "languages": ["en"]},
+    {"id": "v-ai-art", "themes": ["tech.ai"], "size": "M", "languages": ["en"]},
+    {"id": "v-drawing", "themes": ["art.drawing"], "size": "S", "languages": ["fr"]}
+  ],
+  "excludedPairs": []
+}

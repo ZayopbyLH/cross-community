@@ -1,0 +1,987 @@
+{
+  "version": "2026.12.0",
+  "license": "CC-BY-SA-4.0",
+  "description": "Cross-Community theme map v0: the 20 categories and 120 subcategories of Zayop Verses. Deeper levels (subject, angle) are added by contribution.",
+  "themes": [
+    {
+      "id": "sport",
+      "labels": {
+        "fr": "Sport",
+        "en": "Sport"
+      }
+    },
+    {
+      "id": "sport.football",
+      "labels": {
+        "fr": "Football",
+        "en": "Football"
+      }
+    },
+    {
+      "id": "sport.basketball",
+      "labels": {
+        "fr": "Basket",
+        "en": "Basketball"
+      }
+    },
+    {
+      "id": "sport.tennis",
+      "labels": {
+        "fr": "Tennis",
+        "en": "Tennis"
+      }
+    },
+    {
+      "id": "sport.combat",
+      "labels": {
+        "fr": "Sports de combat",
+        "en": "Combat sports"
+      }
+    },
+    {
+      "id": "sport.athletics",
+      "labels": {
+        "fr": "Athlétisme",
+        "en": "Athletics"
+      }
+    },
+    {
+      "id": "sport.motorsport",
+      "labels": {
+        "fr": "Sport automobile",
+        "en": "Motorsport"
+      }
+    },
+    {
+      "id": "music",
+      "labels": {
+        "fr": "Musique",
+        "en": "Music"
+      }
+    },
+    {
+      "id": "music.hiphop",
+      "labels": {
+        "fr": "Hip-hop & rap",
+        "en": "Hip-hop & rap"
+      }
+    },
+    {
+      "id": "music.afrobeats",
+      "labels": {
+        "fr": "Afrobeats",
+        "en": "Afrobeats"
+      }
+    },
+    {
+      "id": "music.pop",
+      "labels": {
+        "fr": "Pop",
+        "en": "Pop"
+      }
+    },
+    {
+      "id": "music.rnb",
+      "labels": {
+        "fr": "R&B & soul",
+        "en": "R&B & soul"
+      }
+    },
+    {
+      "id": "music.electronic",
+      "labels": {
+        "fr": "Électro",
+        "en": "Electronic"
+      }
+    },
+    {
+      "id": "music.rock",
+      "labels": {
+        "fr": "Rock & métal",
+        "en": "Rock & metal"
+      }
+    },
+    {
+      "id": "film_tv",
+      "labels": {
+        "fr": "Cinéma & séries",
+        "en": "Movies & series"
+      }
+    },
+    {
+      "id": "film_tv.movies",
+      "labels": {
+        "fr": "Films",
+        "en": "Movies"
+      }
+    },
+    {
+      "id": "film_tv.series",
+      "labels": {
+        "fr": "Séries",
+        "en": "TV series"
+      }
+    },
+    {
+      "id": "film_tv.anime",
+      "labels": {
+        "fr": "Animés",
+        "en": "Anime"
+      }
+    },
+    {
+      "id": "film_tv.documentaries",
+      "labels": {
+        "fr": "Documentaires",
+        "en": "Documentaries"
+      }
+    },
+    {
+      "id": "film_tv.animation",
+      "labels": {
+        "fr": "Animation",
+        "en": "Animation"
+      }
+    },
+    {
+      "id": "film_tv.celebrities",
+      "labels": {
+        "fr": "Célébrités",
+        "en": "Celebrities"
+      }
+    },
+    {
+      "id": "gaming",
+      "labels": {
+        "fr": "Jeux vidéo",
+        "en": "Gaming"
+      }
+    },
+    {
+      "id": "gaming.console",
+      "labels": {
+        "fr": "Console",
+        "en": "Console"
+      }
+    },
+    {
+      "id": "gaming.pc",
+      "labels": {
+        "fr": "Jeux PC",
+        "en": "PC gaming"
+      }
+    },
+    {
+      "id": "gaming.mobile",
+      "labels": {
+        "fr": "Jeux mobiles",
+        "en": "Mobile games"
+      }
+    },
+    {
+      "id": "gaming.esports",
+      "labels": {
+        "fr": "E-sport",
+        "en": "Esports"
+      }
+    },
+    {
+      "id": "gaming.retro",
+      "labels": {
+        "fr": "Rétrogaming",
+        "en": "Retro gaming"
+      }
+    },
+    {
+      "id": "gaming.game_dev",
+      "labels": {
+        "fr": "Création de jeux",
+        "en": "Game development"
+      }
+    },
+    {
+      "id": "tech",
+      "labels": {
+        "fr": "Tech",
+        "en": "Tech"
+      }
+    },
+    {
+      "id": "tech.ai",
+      "labels": {
+        "fr": "Intelligence artificielle",
+        "en": "Artificial intelligence"
+      }
+    },
+    {
+      "id": "tech.programming",
+      "labels": {
+        "fr": "Programmation",
+        "en": "Programming"
+      }
+    },
+    {
+      "id": "tech.gadgets",
+      "labels": {
+        "fr": "Gadgets & smartphones",
+        "en": "Gadgets & phones"
+      }
+    },
+    {
+      "id": "tech.startups",
+      "labels": {
+        "fr": "Startups",
+        "en": "Startups"
+      }
+    },
+    {
+      "id": "tech.cybersecurity",
+      "labels": {
+        "fr": "Cybersécurité",
+        "en": "Cybersecurity"
+      }
+    },
+    {
+      "id": "tech.apps",
+      "labels": {
+        "fr": "Applis & web",
+        "en": "Apps & web"
+      }
+    },
+    {
+      "id": "science",
+      "labels": {
+        "fr": "Sciences",
+        "en": "Science"
+      }
+    },
+    {
+      "id": "science.space",
+      "labels": {
+        "fr": "Espace",
+        "en": "Space"
+      }
+    },
+    {
+      "id": "science.physics",
+      "labels": {
+        "fr": "Physique",
+        "en": "Physics"
+      }
+    },
+    {
+      "id": "science.biology",
+      "labels": {
+        "fr": "Biologie",
+        "en": "Biology"
+      }
+    },
+    {
+      "id": "science.chemistry",
+      "labels": {
+        "fr": "Chimie",
+        "en": "Chemistry"
+      }
+    },
+    {
+      "id": "science.mathematics",
+      "labels": {
+        "fr": "Mathématiques",
+        "en": "Mathematics"
+      }
+    },
+    {
+      "id": "science.earth",
+      "labels": {
+        "fr": "Terre & climat",
+        "en": "Earth & climate"
+      }
+    },
+    {
+      "id": "business",
+      "labels": {
+        "fr": "Business & finance",
+        "en": "Business & finance"
+      }
+    },
+    {
+      "id": "business.entrepreneurship",
+      "labels": {
+        "fr": "Entrepreneuriat",
+        "en": "Entrepreneurship"
+      }
+    },
+    {
+      "id": "business.investing",
+      "labels": {
+        "fr": "Investissement",
+        "en": "Investing"
+      }
+    },
+    {
+      "id": "business.crypto",
+      "labels": {
+        "fr": "Crypto",
+        "en": "Crypto"
+      }
+    },
+    {
+      "id": "business.economy",
+      "labels": {
+        "fr": "Économie",
+        "en": "Economy"
+      }
+    },
+    {
+      "id": "business.marketing",
+      "labels": {
+        "fr": "Marketing",
+        "en": "Marketing"
+      }
+    },
+    {
+      "id": "business.careers",
+      "labels": {
+        "fr": "Emploi & carrière",
+        "en": "Jobs & careers"
+      }
+    },
+    {
+      "id": "education",
+      "labels": {
+        "fr": "Éducation",
+        "en": "Education"
+      }
+    },
+    {
+      "id": "education.school",
+      "labels": {
+        "fr": "École",
+        "en": "School"
+      }
+    },
+    {
+      "id": "education.university",
+      "labels": {
+        "fr": "Université",
+        "en": "University"
+      }
+    },
+    {
+      "id": "education.languages",
+      "labels": {
+        "fr": "Langues",
+        "en": "Languages"
+      }
+    },
+    {
+      "id": "education.exams",
+      "labels": {
+        "fr": "Examens & concours",
+        "en": "Exams & competitions"
+      }
+    },
+    {
+      "id": "education.online_courses",
+      "labels": {
+        "fr": "Cours en ligne",
+        "en": "Online courses"
+      }
+    },
+    {
+      "id": "education.teaching",
+      "labels": {
+        "fr": "Enseignement",
+        "en": "Teaching"
+      }
+    },
+    {
+      "id": "news",
+      "labels": {
+        "fr": "Actu & politique",
+        "en": "News & politics"
+      }
+    },
+    {
+      "id": "news.world",
+      "labels": {
+        "fr": "International",
+        "en": "World news"
+      }
+    },
+    {
+      "id": "news.politics",
+      "labels": {
+        "fr": "Politique",
+        "en": "Politics"
+      }
+    },
+    {
+      "id": "news.society",
+      "labels": {
+        "fr": "Société",
+        "en": "Society"
+      }
+    },
+    {
+      "id": "news.africa",
+      "labels": {
+        "fr": "Afrique",
+        "en": "Africa"
+      }
+    },
+    {
+      "id": "news.europe",
+      "labels": {
+        "fr": "Europe",
+        "en": "Europe"
+      }
+    },
+    {
+      "id": "news.fact_checking",
+      "labels": {
+        "fr": "Vérification des faits",
+        "en": "Fact-checking"
+      }
+    },
+    {
+      "id": "art",
+      "labels": {
+        "fr": "Art & culture",
+        "en": "Art & culture"
+      }
+    },
+    {
+      "id": "art.drawing",
+      "labels": {
+        "fr": "Peinture & dessin",
+        "en": "Painting & drawing"
+      }
+    },
+    {
+      "id": "art.photography",
+      "labels": {
+        "fr": "Photographie",
+        "en": "Photography"
+      }
+    },
+    {
+      "id": "art.design",
+      "labels": {
+        "fr": "Design",
+        "en": "Design"
+      }
+    },
+    {
+      "id": "art.theatre",
+      "labels": {
+        "fr": "Théâtre & danse",
+        "en": "Theatre & dance"
+      }
+    },
+    {
+      "id": "art.street_art",
+      "labels": {
+        "fr": "Street art",
+        "en": "Street art"
+      }
+    },
+    {
+      "id": "art.crafts",
+      "labels": {
+        "fr": "Artisanat & DIY",
+        "en": "Crafts & DIY"
+      }
+    },
+    {
+      "id": "books",
+      "labels": {
+        "fr": "Livres & écriture",
+        "en": "Books & writing"
+      }
+    },
+    {
+      "id": "books.novels",
+      "labels": {
+        "fr": "Romans",
+        "en": "Novels"
+      }
+    },
+    {
+      "id": "books.comics",
+      "labels": {
+        "fr": "BD & mangas",
+        "en": "Comics & manga"
+      }
+    },
+    {
+      "id": "books.poetry",
+      "labels": {
+        "fr": "Poésie",
+        "en": "Poetry"
+      }
+    },
+    {
+      "id": "books.writing",
+      "labels": {
+        "fr": "Écriture",
+        "en": "Writing"
+      }
+    },
+    {
+      "id": "books.nonfiction",
+      "labels": {
+        "fr": "Essais & documents",
+        "en": "Non-fiction"
+      }
+    },
+    {
+      "id": "books.book_club",
+      "labels": {
+        "fr": "Club de lecture",
+        "en": "Book club"
+      }
+    },
+    {
+      "id": "food",
+      "labels": {
+        "fr": "Cuisine & gastronomie",
+        "en": "Food & cooking"
+      }
+    },
+    {
+      "id": "food.recipes",
+      "labels": {
+        "fr": "Recettes",
+        "en": "Recipes"
+      }
+    },
+    {
+      "id": "food.restaurants",
+      "labels": {
+        "fr": "Restaurants",
+        "en": "Restaurants"
+      }
+    },
+    {
+      "id": "food.pastry",
+      "labels": {
+        "fr": "Pâtisserie",
+        "en": "Pastry & baking"
+      }
+    },
+    {
+      "id": "food.african",
+      "labels": {
+        "fr": "Cuisine africaine",
+        "en": "African cuisine"
+      }
+    },
+    {
+      "id": "food.vegan",
+      "labels": {
+        "fr": "Végane & healthy",
+        "en": "Vegan & healthy"
+      }
+    },
+    {
+      "id": "food.drinks",
+      "labels": {
+        "fr": "Boissons",
+        "en": "Drinks"
+      }
+    },
+    {
+      "id": "travel",
+      "labels": {
+        "fr": "Voyage",
+        "en": "Travel"
+      }
+    },
+    {
+      "id": "travel.destinations",
+      "labels": {
+        "fr": "Destinations",
+        "en": "Destinations"
+      }
+    },
+    {
+      "id": "travel.backpacking",
+      "labels": {
+        "fr": "Sac à dos",
+        "en": "Backpacking"
+      }
+    },
+    {
+      "id": "travel.tips",
+      "labels": {
+        "fr": "Bons plans voyage",
+        "en": "Travel tips"
+      }
+    },
+    {
+      "id": "travel.expat",
+      "labels": {
+        "fr": "Vie d'expatrié",
+        "en": "Expat life"
+      }
+    },
+    {
+      "id": "travel.road_trips",
+      "labels": {
+        "fr": "Road trips",
+        "en": "Road trips"
+      }
+    },
+    {
+      "id": "travel.city_guides",
+      "labels": {
+        "fr": "Guides de villes",
+        "en": "City guides"
+      }
+    },
+    {
+      "id": "fashion",
+      "labels": {
+        "fr": "Mode & beauté",
+        "en": "Fashion & beauty"
+      }
+    },
+    {
+      "id": "fashion.streetwear",
+      "labels": {
+        "fr": "Streetwear",
+        "en": "Streetwear"
+      }
+    },
+    {
+      "id": "fashion.luxury",
+      "labels": {
+        "fr": "Luxe",
+        "en": "Luxury"
+      }
+    },
+    {
+      "id": "fashion.makeup",
+      "labels": {
+        "fr": "Maquillage",
+        "en": "Makeup"
+      }
+    },
+    {
+      "id": "fashion.skincare",
+      "labels": {
+        "fr": "Soins de la peau",
+        "en": "Skincare"
+      }
+    },
+    {
+      "id": "fashion.hair",
+      "labels": {
+        "fr": "Cheveux",
+        "en": "Hair"
+      }
+    },
+    {
+      "id": "fashion.sneakers",
+      "labels": {
+        "fr": "Sneakers",
+        "en": "Sneakers"
+      }
+    },
+    {
+      "id": "health",
+      "labels": {
+        "fr": "Santé & forme",
+        "en": "Health & fitness"
+      }
+    },
+    {
+      "id": "health.workout",
+      "labels": {
+        "fr": "Musculation & sport",
+        "en": "Workout"
+      }
+    },
+    {
+      "id": "health.nutrition",
+      "labels": {
+        "fr": "Nutrition",
+        "en": "Nutrition"
+      }
+    },
+    {
+      "id": "health.wellbeing",
+      "labels": {
+        "fr": "Bien-être mental",
+        "en": "Mental wellbeing"
+      }
+    },
+    {
+      "id": "health.yoga",
+      "labels": {
+        "fr": "Yoga & méditation",
+        "en": "Yoga & meditation"
+      }
+    },
+    {
+      "id": "health.sleep",
+      "labels": {
+        "fr": "Sommeil",
+        "en": "Sleep"
+      }
+    },
+    {
+      "id": "health.medicine",
+      "labels": {
+        "fr": "Médecine & soins",
+        "en": "Medicine & care"
+      }
+    },
+    {
+      "id": "family",
+      "labels": {
+        "fr": "Famille & relations",
+        "en": "Family & relationships"
+      }
+    },
+    {
+      "id": "family.parenting",
+      "labels": {
+        "fr": "Parentalité",
+        "en": "Parenting"
+      }
+    },
+    {
+      "id": "family.couples",
+      "labels": {
+        "fr": "Vie de couple",
+        "en": "Couples"
+      }
+    },
+    {
+      "id": "family.dating",
+      "labels": {
+        "fr": "Rencontres",
+        "en": "Dating"
+      }
+    },
+    {
+      "id": "family.friendship",
+      "labels": {
+        "fr": "Amitié",
+        "en": "Friendship"
+      }
+    },
+    {
+      "id": "family.weddings",
+      "labels": {
+        "fr": "Mariages",
+        "en": "Weddings"
+      }
+    },
+    {
+      "id": "family.home",
+      "labels": {
+        "fr": "Maison & déco",
+        "en": "Home & living"
+      }
+    },
+    {
+      "id": "humor",
+      "labels": {
+        "fr": "Humour & mèmes",
+        "en": "Humor & memes"
+      }
+    },
+    {
+      "id": "humor.memes",
+      "labels": {
+        "fr": "Mèmes",
+        "en": "Memes"
+      }
+    },
+    {
+      "id": "humor.jokes",
+      "labels": {
+        "fr": "Blagues",
+        "en": "Jokes"
+      }
+    },
+    {
+      "id": "humor.funny_videos",
+      "labels": {
+        "fr": "Vidéos drôles",
+        "en": "Funny videos"
+      }
+    },
+    {
+      "id": "humor.satire",
+      "labels": {
+        "fr": "Satire",
+        "en": "Satire"
+      }
+    },
+    {
+      "id": "humor.sketches",
+      "labels": {
+        "fr": "Sketchs",
+        "en": "Sketches"
+      }
+    },
+    {
+      "id": "humor.stand_up",
+      "labels": {
+        "fr": "Stand-up",
+        "en": "Stand-up"
+      }
+    },
+    {
+      "id": "nature",
+      "labels": {
+        "fr": "Animaux & nature",
+        "en": "Animals & nature"
+      }
+    },
+    {
+      "id": "nature.pets",
+      "labels": {
+        "fr": "Animaux de compagnie",
+        "en": "Pets"
+      }
+    },
+    {
+      "id": "nature.wildlife",
+      "labels": {
+        "fr": "Faune sauvage",
+        "en": "Wildlife"
+      }
+    },
+    {
+      "id": "nature.gardening",
+      "labels": {
+        "fr": "Jardinage & plantes",
+        "en": "Gardening & plants"
+      }
+    },
+    {
+      "id": "nature.ecology",
+      "labels": {
+        "fr": "Écologie",
+        "en": "Ecology"
+      }
+    },
+    {
+      "id": "nature.hiking",
+      "labels": {
+        "fr": "Randonnée & plein air",
+        "en": "Hiking & outdoors"
+      }
+    },
+    {
+      "id": "nature.ocean",
+      "labels": {
+        "fr": "Océan & mer",
+        "en": "Ocean & sea"
+      }
+    },
+    {
+      "id": "spirituality",
+      "labels": {
+        "fr": "Foi & spiritualité",
+        "en": "Faith & spirituality"
+      }
+    },
+    {
+      "id": "spirituality.christianity",
+      "labels": {
+        "fr": "Christianisme",
+        "en": "Christianity"
+      }
+    },
+    {
+      "id": "spirituality.islam",
+      "labels": {
+        "fr": "Islam",
+        "en": "Islam"
+      }
+    },
+    {
+      "id": "spirituality.judaism",
+      "labels": {
+        "fr": "Judaïsme",
+        "en": "Judaism"
+      }
+    },
+    {
+      "id": "spirituality.eastern",
+      "labels": {
+        "fr": "Spiritualités orientales",
+        "en": "Eastern spiritualities"
+      }
+    },
+    {
+      "id": "spirituality.philosophy",
+      "labels": {
+        "fr": "Philosophie",
+        "en": "Philosophy"
+      }
+    },
+    {
+      "id": "spirituality.personal_growth",
+      "labels": {
+        "fr": "Développement personnel",
+        "en": "Personal growth"
+      }
+    },
+    {
+      "id": "community",
+      "labels": {
+        "fr": "Communauté & local",
+        "en": "Community & local"
+      }
+    },
+    {
+      "id": "community.events",
+      "labels": {
+        "fr": "Événements locaux",
+        "en": "Local events"
+      }
+    },
+    {
+      "id": "community.volunteering",
+      "labels": {
+        "fr": "Bénévolat",
+        "en": "Volunteering"
+      }
+    },
+    {
+      "id": "community.associations",
+      "labels": {
+        "fr": "Associations",
+        "en": "Clubs & associations"
+      }
+    },
+    {
+      "id": "community.jobs",
+      "labels": {
+        "fr": "Emplois locaux",
+        "en": "Local jobs"
+      }
+    },
+    {
+      "id": "community.housing",
+      "labels": {
+        "fr": "Logement",
+        "en": "Housing"
+      }
+    },
+    {
+      "id": "community.marketplace",
+      "labels": {
+        "fr": "Achat & vente",
+        "en": "Buy & sell"
+      }
+    }
+  ]
+}

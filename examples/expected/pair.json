@@ -1,0 +1,242 @@
+[ {
+  "a" : "v-azur-fc",
+  "b" : "v-orange-fc",
+  "score" : 0.94,
+  "themes" : {
+    "a" : "sport.football",
+    "b" : "sport.football"
+  },
+  "reasons" : [ {
+    "code" : "SAME_DISCIPLINE",
+    "theme" : "sport.football"
+  }, {
+    "code" : "SHARED_TOPIC",
+    "key" : "#derby",
+    "levelA" : "MEDIUM",
+    "levelB" : "HIGH",
+    "event" : "MATCH",
+    "date" : "2026-12-06",
+    "windowFrom" : "2026-12-05",
+    "windowTo" : "2026-12-07",
+    "type" : "RIVALRY",
+    "intensity" : 1,
+    "curated" : true
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "L",
+    "b" : "L"
+  }, {
+    "code" : "NEVER_CROSSED"
+  }, {
+    "code" : "SHARED_LANGUAGE",
+    "languages" : [ "fr" ]
+  } ],
+  "window" : {
+    "from" : "2026-12-05",
+    "to" : "2026-12-07"
+  },
+  "components" : {
+    "P" : 1.0,
+    "C" : 0.8,
+    "E" : 1.0,
+    "N" : 1.0,
+    "themeWeight" : 1.0,
+    "languageFactor" : 1.0
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default"
+}, {
+  "a" : "v-debat-droite",
+  "b" : "v-debat-gauche",
+  "score" : 0.9333,
+  "themes" : {
+    "a" : "news.politics",
+    "b" : "news.politics"
+  },
+  "reasons" : [ {
+    "code" : "SAME_DISCIPLINE",
+    "theme" : "news.politics"
+  }, {
+    "code" : "SHARED_TOPIC",
+    "key" : "#election",
+    "levelA" : "HIGH",
+    "levelB" : "HIGH",
+    "event" : "ELECTION",
+    "date" : "2026-12-13",
+    "windowFrom" : "2026-12-12",
+    "windowTo" : "2026-12-14",
+    "type" : "DEBATE",
+    "intensity" : 3,
+    "curated" : true
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "XL",
+    "b" : "L"
+  }, {
+    "code" : "NEVER_CROSSED"
+  }, {
+    "code" : "SHARED_LANGUAGE",
+    "languages" : [ "fr" ]
+  } ],
+  "window" : {
+    "from" : "2026-12-12",
+    "to" : "2026-12-14"
+  },
+  "components" : {
+    "P" : 1.0,
+    "C" : 1.0,
+    "E" : 0.6666666666666667,
+    "N" : 1.0,
+    "themeWeight" : 1.0,
+    "languageFactor" : 1.0
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default"
+}, {
+  "a" : "v-console-gang",
+  "b" : "v-pc-master",
+  "score" : 0.64,
+  "themes" : {
+    "a" : "gaming.console",
+    "b" : "gaming.pc"
+  },
+  "reasons" : [ {
+    "code" : "SAME_DOMAIN",
+    "theme" : "gaming"
+  }, {
+    "code" : "TENSION",
+    "type" : "RIVALRY",
+    "intensity" : 1,
+    "a" : "gaming.console",
+    "b" : "gaming.pc"
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "L",
+    "b" : "XL"
+  }, {
+    "code" : "NEVER_CROSSED"
+  }, {
+    "code" : "SHARED_LANGUAGE",
+    "languages" : [ "en" ]
+  } ],
+  "components" : {
+    "P" : 0.3333333333333333,
+    "C" : 0.8,
+    "E" : 0.6666666666666667,
+    "N" : 1.0,
+    "themeWeight" : 1.0,
+    "languageFactor" : 1.0
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default"
+}, {
+  "a" : "v-climat",
+  "b" : "v-road-trip",
+  "score" : 0.5833,
+  "themes" : {
+    "a" : "nature.ecology",
+    "b" : "travel.road_trips"
+  },
+  "reasons" : [ {
+    "code" : "TENSION",
+    "type" : "DEBATE",
+    "intensity" : 2,
+    "a" : "travel.road_trips",
+    "b" : "nature.ecology"
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "L",
+    "b" : "M"
+  }, {
+    "code" : "NEVER_CROSSED"
+  }, {
+    "code" : "SHARED_LANGUAGE",
+    "languages" : [ "fr" ]
+  } ],
+  "components" : {
+    "P" : 0.0,
+    "C" : 1.0,
+    "E" : 0.6666666666666667,
+    "N" : 1.0,
+    "themeWeight" : 1.0,
+    "languageFactor" : 1.0
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default"
+}, {
+  "a" : "v-createurs-ia",
+  "b" : "v-croquis",
+  "score" : 0.5833,
+  "themes" : {
+    "a" : "tech.ai",
+    "b" : "art.drawing"
+  },
+  "reasons" : [ {
+    "code" : "TENSION",
+    "type" : "DEBATE",
+    "intensity" : 2,
+    "a" : "tech.ai",
+    "b" : "art.drawing"
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "M",
+    "b" : "S"
+  }, {
+    "code" : "NEVER_CROSSED"
+  }, {
+    "code" : "SHARED_LANGUAGE",
+    "languages" : [ "fr" ]
+  } ],
+  "components" : {
+    "P" : 0.0,
+    "C" : 1.0,
+    "E" : 0.6666666666666667,
+    "N" : 1.0,
+    "themeWeight" : 1.0,
+    "languageFactor" : 1.0
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default"
+}, {
+  "a" : "v-binge",
+  "b" : "v-cine-club",
+  "score" : 0.576,
+  "themes" : {
+    "a" : "film_tv.series",
+    "b" : "film_tv.movies"
+  },
+  "reasons" : [ {
+    "code" : "SAME_DOMAIN",
+    "theme" : "film_tv"
+  }, {
+    "code" : "TENSION",
+    "type" : "RIVALRY",
+    "intensity" : 1,
+    "a" : "film_tv.series",
+    "b" : "film_tv.movies"
+  }, {
+    "code" : "SIZE_BALANCE",
+    "a" : "XL",
+    "b" : "L"
+  }, {
+    "code" : "NEVER_CROSSED"
+  }, {
+    "code" : "NO_SHARED_LANGUAGE"
+  } ],
+  "components" : {
+    "P" : 0.3333333333333333,
+    "C" : 0.8,
+    "E" : 0.6666666666666667,
+    "N" : 1.0,
+    "themeWeight" : 1.0,
+    "languageFactor" : 0.9
+  },
+  "taxonomyVersion" : "2026.12.0",
+  "tensionsVersion" : "2026.12.0",
+  "settings" : "default"
+} ]
